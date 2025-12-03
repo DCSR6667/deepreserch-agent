@@ -1,0 +1,63 @@
+# Core AI/LLM - OpenAI Agents SDK
+openai-agents>=0.1.0  # OpenAI Agents framework with Agent() class
+openai>=1.50.0  # Latest version with Agents/Assistants API support
+
+# Search API
+google-search-results>=2.4.2  # Serper API wrapper
+
+# Web scraping and content extraction
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+httpx>=0.25.0  # Modern HTTP client (used by OpenAI SDK)
+playwright>=1.40.0  # For dynamic web pages. After installing, run: playwright install chromium
+lxml>=4.9.0
+
+# Document processing
+pypdf>=3.17.0
+python-docx>=1.1.0
+markdown>=3.5.0
+python-pptx>=0.6.23  # PowerPoint support
+reportlab>=4.0.0  # PDF generation for reports
+
+# Data handling
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async support
+aiohttp>=3.9.0
+nest_asyncio>=1.5.0  # For running async code in Jupyter notebooks
+
+# Utilities
+pydantic>=2.0.0  # Data validation
+tenacity>=8.2.0  # Retry logic for API calls
+tiktoken>=0.5.0  # Token counting for OpenAI models
+
+# File handling for OpenAI Assistants
+filetype>=1.2.0  # Detect file types
+
+# Optional: Vector databases for knowledge retrieval
+chromadb>=0.4.0
+# faiss-cpu>=1.7.4  # Alternative to chromadb
+
+# Optional: Logging and monitoring
+loguru>=0.7.0
+rich>=13.7.0  # Beautiful terminal output
+
+# Jupyter Notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=7.0.0
+
+# UI Framework
+gradio>=4.0.0  # Web UI for the research agent
+
+# Optional: API framework (if building a web service)
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+
+# Optional: Database for storing research results
+# sqlalchemy>=2.0.0
+# sqlite3  # Built-in with Python
